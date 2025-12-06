@@ -1,4 +1,4 @@
-import { Megaphone, FileText, Wrench, Trash2, Lightbulb } from "lucide-react";
+import { Megaphone, FileText, Wrench, Trash2, Lightbulb, FilePenLine } from "lucide-react";
 
 export const announcements = [
   {
@@ -23,27 +23,27 @@ export const announcements = [
 
 export const documents = [
   {
-    icon: FileText,
-    title: "Formulir Pengajuan KTP",
-    description: "Dokumen untuk pengajuan Kartu Tanda Penduduk baru atau perpanjangan.",
-    url: "/documents/form-ktp.pdf",
+    icon: FilePenLine,
+    title: "Formulir Online Pengajuan KTP",
+    description: "Isi formulir online untuk pengajuan Kartu Tanda Penduduk baru atau perpanjangan.",
+    url: "/layanan/ktp",
   },
   {
     icon: FileText,
     title: "Formulir Kartu Keluarga",
-    description: "Digunakan untuk pendaftaran atau perubahan data Kartu Keluarga.",
+    description: "Unduh dokumen untuk pendaftaran atau perubahan data Kartu Keluarga.",
     url: "/documents/form-kk.pdf",
   },
   {
     icon: FileText,
     title: "Surat Keterangan Usaha (SKU)",
-    description: "Formulir aplikasi untuk mendapatkan Surat Keterangan Usaha dari kelurahan.",
+    description: "Unduh formulir aplikasi untuk mendapatkan Surat Keterangan Usaha dari kelurahan.",
     url: "/documents/form-sku.pdf",
   },
    {
     icon: FileText,
     title: "Formulir Izin Mendirikan Bangunan (IMB)",
-    description: "Dokumen wajib untuk permohonan izin membangun atau merenovasi bangunan.",
+    description: "Unduh dokumen wajib untuk permohonan izin membangun atau merenovasi bangunan.",
     url: "/documents/form-imb.pdf",
   },
 ];
