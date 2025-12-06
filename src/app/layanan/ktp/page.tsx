@@ -1,6 +1,7 @@
 'use client';
 
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useEffect } from 'react';
+import { useFormStatus } from 'react-dom';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 import { Input } from "@/components/ui/input";
@@ -8,7 +9,6 @@ import { Textarea } from '@/components/ui/textarea';
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Button } from "@/components/ui/button";
 import { submitKtpApplication, type FormState } from './actions';
-import { useEffect } from 'react';
 import { useToast } from '@/hooks/use-toast';
 import { FilePenLine, Loader2, Send } from 'lucide-react';
 import Link from 'next/link';
@@ -28,7 +28,7 @@ function SubmitButton() {
 }
 
 export default function PengajuanKtpPage() {
-  const [state, formAction] = useFormState(submitKtpApplication, initialState);
+  const [state, formAction] = useActionState(submitKtpApplication, initialState);
   const { toast } = useToast();
 
   useEffect(() => {
