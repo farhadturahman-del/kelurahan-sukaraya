@@ -6,8 +6,8 @@ import Header from '@/components/layout/header';
 import Footer from '@/components/layout/footer';
 
 export const metadata: Metadata = {
-  title: 'Sukarajaya Connect',
-  description: 'Website Kantor Kelurahan Sukarajaya',
+  title: 'Sukaraya Connect',
+  description: 'Website Kantor Kelurahan Sukaraya',
   icons: [{ rel: 'icon', url: '/favicon.ico' }],
 };
 

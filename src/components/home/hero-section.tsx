@@ -22,10 +22,10 @@ export function HeroSection() {
       <div className="absolute inset-0 bg-primary/60" />
       <div className="relative z-10 max-w-4xl mx-auto px-4">
         <h1 className="text-4xl md:text-6xl font-bold font-headline drop-shadow-lg">
-          Selamat Datang di Sukarajaya Connect
+          Selamat Datang di Sukaraya Connect
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-2xl mx-auto drop-shadow-md">
-          Portal layanan digital untuk warga Kelurahan Sukarajaya. Akses informasi, ajukan layanan, dan unduh dokumen dengan mudah.
+          Portal layanan digital untuk warga Kelurahan Sukaraya. Akses informasi, ajukan layanan, dan unduh dokumen dengan mudah.
         </p>
         <div className="mt-8 flex justify-center gap-4">
           <Button size="lg" asChild className="bg-accent text-accent-foreground hover:bg-accent/90">

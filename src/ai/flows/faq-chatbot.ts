@@ -1,6 +1,6 @@
 'use server';
 /**
- * @fileOverview A FAQ chatbot for the Sukarajaya Connect website.
+ * @fileOverview A FAQ chatbot for the Sukaraya Connect website.
  *
  * - faqChatbot - A function that handles the chatbot interaction.
  * - FaqChatbotInput - The input type for the faqChatbot function.
@@ -28,7 +28,7 @@ const prompt = ai.definePrompt({
   name: 'faqChatbotPrompt',
   input: {schema: FaqChatbotInputSchema},
   output: {schema: FaqChatbotOutputSchema},
-  prompt: `You are a chatbot for the Sukarajaya village office. Your job is to answer questions about village services, policies, and procedures.
+  prompt: `You are a chatbot for the Sukaraya village office. Your job is to answer questions about village services, policies, and procedures.
 
 Question: {{{query}}}
 

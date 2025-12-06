@@ -11,7 +11,7 @@ export function AnnouncementsSection() {
             Pengumuman & Informasi
           </h2>
           <p className="mt-2 text-lg text-muted-foreground max-w-2xl mx-auto">
-            Informasi terkini dan pengumuman penting untuk warga Kelurahan Sukarajaya.
+            Informasi terkini dan pengumuman penting untuk warga Kelurahan Sukaraya.
           </p>
         </div>
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">

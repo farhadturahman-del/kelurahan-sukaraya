@@ -84,7 +84,7 @@ export function ServicesSection() {
                                     <FormItem>
                                     <FormLabel>Alamat</FormLabel>
                                     <FormControl>
-                                        <Input placeholder="Jl. Sukarajaya No. 1" {...field} />
+                                        <Input placeholder="Jl. Sukaraya No. 1" {...field} />
                                     </FormControl>
                                     <FormMessage />
                                     </FormItem>

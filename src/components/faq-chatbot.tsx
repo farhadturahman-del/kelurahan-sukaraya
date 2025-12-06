@@ -61,7 +61,7 @@ export default function FaqChatbot() {
                 <AvatarFallback className='bg-primary text-primary-foreground'><Bot size={20} /></AvatarFallback>
               </Avatar>
               <div className="bg-secondary rounded-lg p-3 max-w-[80%]">
-                <p className="text-sm">Halo! Saya asisten virtual Kelurahan Sukarajaya. Ada yang bisa saya bantu?</p>
+                <p className="text-sm">Halo! Saya asisten virtual Kelurahan Sukaraya. Ada yang bisa saya bantu?</p>
               </div>
             </div>
             {messages.map((message, index) => (

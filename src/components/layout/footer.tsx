@@ -7,7 +7,7 @@ export default function Footer() {
     <footer className="border-t">
       <div className="container flex h-14 items-center justify-center">
         <p className="text-center text-sm text-muted-foreground">
-          &copy; {currentYear} Kantor Kelurahan Sukarajaya. All rights reserved.
+          &copy; {currentYear} Kantor Kelurahan Sukaraya. All rights reserved.
         </p>
       </div>
     </footer>

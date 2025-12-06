@@ -21,7 +21,7 @@ export default function Header() {
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <LandmarkIcon className="h-6 w-6 text-primary" />
             <span className="font-bold font-headline sm:inline-block">
-              Sukarajaya Connect
+              Sukaraya Connect
             </span>
           </Link>
           <nav className="hidden gap-6 text-sm md:flex">
@@ -59,7 +59,7 @@ export default function Header() {
                 <div className="flex items-center border-b pb-2">
                    <Link href="/" className="flex items-center space-x-2">
                      <LandmarkIcon className="h-6 w-6 text-primary" />
-                     <span className="font-bold font-headline">Sukarajaya</span>
+                     <span className="font-bold font-headline">Sukaraya</span>
                    </Link>
                 </div>
                 <nav className="mt-4 flex flex-col gap-4">
