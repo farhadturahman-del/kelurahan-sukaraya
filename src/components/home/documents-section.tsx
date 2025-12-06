@@ -29,15 +29,15 @@ export function DocumentsSection() {
                 
                 <Button asChild variant="ghost" size="icon" className="mt-2 md:mt-0 md:ml-4 text-accent hover:text-accent/90 hover:bg-accent/10">
                     <Link href={doc.url}>
-                        {doc.url.startsWith('/') ? <ArrowRight className="h-5 w-5" /> : <Download className="h-5 w-5" />}
-                        <span className="sr-only">{doc.url.startsWith('/') ? `Ajukan ${doc.title}` : `Download ${doc.title}`}</span>
+                        <ArrowRight className="h-5 w-5" />
+                        <span className="sr-only">{`Ajukan ${doc.title}`}</span>
                     </Link>
                 </Button>
             </Card>
           ))}
         </div>
         <div className="mt-8 text-center text-sm text-muted-foreground">
-          <p>Untuk formulir yang diunduh, silakan buat folder `public/documents` dan letakkan file PDF Anda di sana.</p>
+          <p>Pilih salah satu layanan dokumen di atas untuk memulai pengajuan secara online.</p>
         </div>
       </div>
     </section>

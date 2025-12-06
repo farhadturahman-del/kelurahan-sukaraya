@@ -30,21 +30,21 @@ export const documents = [
   },
   {
     icon: FileText,
-    title: "Formulir Kartu Keluarga",
-    description: "Unduh dokumen untuk pendaftaran atau perubahan data Kartu Keluarga.",
-    url: "/documents/form-kk.pdf",
+    title: "Formulir Online Kartu Keluarga",
+    description: "Isi formulir untuk pendaftaran atau perubahan data Kartu Keluarga.",
+    url: "/layanan/kk",
   },
   {
     icon: FileText,
     title: "Surat Keterangan Usaha (SKU)",
-    description: "Unduh formulir aplikasi untuk mendapatkan Surat Keterangan Usaha dari kelurahan.",
-    url: "/documents/form-sku.pdf",
+    description: "Isi formulir aplikasi untuk mendapatkan Surat Keterangan Usaha dari kelurahan.",
+    url: "/layanan/sku",
   },
    {
     icon: FileText,
     title: "Formulir Izin Mendirikan Bangunan (IMB)",
-    description: "Unduh dokumen wajib untuk permohonan izin membangun atau merenovasi bangunan.",
-    url: "/documents/form-imb.pdf",
+    description: "Isi formulir untuk permohonan izin membangun atau merenovasi bangunan.",
+    url: "/layanan/imb",
   },
 ];
 
