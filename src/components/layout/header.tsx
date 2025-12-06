@@ -8,9 +8,9 @@ import { Menu, Bot } from 'lucide-react';
 
 const navLinks = [
   { href: '/', label: 'Home' },
-  { href: '/#announcements', label: 'Announcements' },
-  { href: '/#services', label: 'Services' },
-  { href: '/#documents', label: 'Documents' },
+  { href: '/#announcements', label: 'Pengumuman' },
+  { href: '/#services', label: 'Layanan' },
+  { href: '/#documents', label: 'Dokumen' },
   { href: '/faq', label: 'FAQ Chatbot', isButton: true },
 ];
 
