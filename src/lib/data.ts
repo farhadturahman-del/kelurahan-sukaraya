@@ -1,0 +1,52 @@
+import { Megaphone, FileText, Wrench, Trash2, Lightbulb } from "lucide-react";
+
+export const announcements = [
+  {
+    icon: Megaphone,
+    title: "Jadwal Baru Pelayanan Kantor Kelurahan",
+    date: "20 Juli 2024",
+    content: "Mulai 1 Agustus 2024, jam pelayanan kantor kelurahan akan diperpanjang hingga pukul 16:00 WIB setiap hari kerja.",
+  },
+  {
+    icon: Megaphone,
+    title: "Program Gotong Royong Lingkungan",
+    date: "18 Juli 2024",
+    content: "Diadakan kegiatan gotong royong serentak pada hari Minggu, 28 Juli 2024. Diharapkan partisipasi seluruh warga.",
+  },
+  {
+    icon: Megaphone,
+    title: "Vaksinasi COVID-19 Dosis Ke-4",
+    date: "15 Juli 2024",
+    content: "Pemberian vaksinasi booster kedua akan dilaksanakan di balai desa mulai tanggal 5 hingga 10 Agustus 2024.",
+  },
+];
+
+export const documents = [
+  {
+    icon: FileText,
+    title: "Formulir Pengajuan KTP",
+    description: "Dokumen untuk pengajuan Kartu Tanda Penduduk baru atau perpanjangan.",
+  },
+  {
+    icon: FileText,
+    title: "Formulir Kartu Keluarga",
+    description: "Digunakan для pendaftaran atau perubahan data Kartu Keluarga.",
+  },
+  {
+    icon: FileText,
+    title: "Surat Keterangan Usaha (SKU)",
+    description: "Formulir aplikasi untuk mendapatkan Surat Keterangan Usaha dari kelurahan.",
+  },
+   {
+    icon: FileText,
+    title: "Formulir Izin Mendirikan Bangunan (IMB)",
+    description: "Dokumen wajib untuk permohonan izin membangun atau merenovasi bangunan.",
+  },
+];
+
+
+export const serviceTypes = [
+  { value: "garbage-collection", label: "Pengangkutan Sampah", icon: Trash2 },
+  { value: "street-repair", label: "Perbaikan Jalan", icon: Wrench },
+  { value: "street-lighting", label: "Penerangan Jalan", icon: Lightbulb },
+];
