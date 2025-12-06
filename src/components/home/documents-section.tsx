@@ -2,6 +2,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { documents } from "@/lib/data";
 import { Button } from "@/components/ui/button";
 import { Download } from "lucide-react";
+import Link from "next/link";
 
 export function DocumentsSection() {
   return (
@@ -25,9 +26,11 @@ export function DocumentsSection() {
                     <h3 className="font-bold font-headline">{doc.title}</h3>
                     <p className="text-sm text-muted-foreground">{doc.description}</p>
                 </div>
-                <Button variant="ghost" size="icon" className="mt-2 md:mt-0 md:ml-4 text-accent hover:text-accent/90 hover:bg-accent/10">
-                    <Download className="h-5 w-5" />
-                    <span className="sr-only">Download {doc.title}</span>
+                <Button asChild variant="ghost" size="icon" className="mt-2 md:mt-0 md:ml-4 text-accent hover:text-accent/90 hover:bg-accent/10">
+                    <Link href={doc.url} target="_blank" download>
+                        <Download className="h-5 w-5" />
+                        <span className="sr-only">Download {doc.title}</span>
+                    </Link>
                 </Button>
             </Card>
           ))}

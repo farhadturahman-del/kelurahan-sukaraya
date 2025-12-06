@@ -26,21 +26,25 @@ export const documents = [
     icon: FileText,
     title: "Formulir Pengajuan KTP",
     description: "Dokumen untuk pengajuan Kartu Tanda Penduduk baru atau perpanjangan.",
+    url: "/documents/form-ktp.pdf",
   },
   {
     icon: FileText,
     title: "Formulir Kartu Keluarga",
-    description: "Digunakan для pendaftaran atau perubahan data Kartu Keluarga.",
+    description: "Digunakan untuk pendaftaran atau perubahan data Kartu Keluarga.",
+    url: "/documents/form-kk.pdf",
   },
   {
     icon: FileText,
     title: "Surat Keterangan Usaha (SKU)",
     description: "Formulir aplikasi untuk mendapatkan Surat Keterangan Usaha dari kelurahan.",
+    url: "/documents/form-sku.pdf",
   },
    {
     icon: FileText,
     title: "Formulir Izin Mendirikan Bangunan (IMB)",
     description: "Dokumen wajib untuk permohonan izin membangun atau merenovasi bangunan.",
+    url: "/documents/form-imb.pdf",
   },
 ];
 
