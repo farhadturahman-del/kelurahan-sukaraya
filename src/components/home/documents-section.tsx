@@ -26,7 +26,13 @@ export function DocumentsSection() {
                     <h3 className="font-bold font-headline">{doc.title}</h3>
                     <p className="text-sm text-muted-foreground">{doc.description}</p>
                 </div>
-                <Button asChild variant="ghost" size="icon" className="mt-2 md:mt-0 md:ml-4 text-accent hover:text-accent/90 hover:bg-accent/10">
+                {/* 
+                  TODO: Untuk mengaktifkan tombol unduh:
+                  1. Buat folder `public/documents` di root proyek Anda.
+                  2. Tempatkan file-file PDF (misal: 'form-ktp.pdf') di dalam folder `public/documents`.
+                  3. Hapus 'disabled' dari komponen Button di bawah dan pastikan 'href' sesuai nama file.
+                */}
+                <Button asChild variant="ghost" size="icon" className="mt-2 md:mt-0 md:ml-4 text-accent hover:text-accent/90 hover:bg-accent/10" disabled>
                     <Link href={doc.url} target="_blank" download>
                         <Download className="h-5 w-5" />
                         <span className="sr-only">Download {doc.title}</span>
