@@ -7,6 +7,7 @@ import { LandmarkIcon } from '@/components/icons';
 import { Menu, Bot } from 'lucide-react';
 
 const navLinks = [
+  { href: '/', label: 'Home' },
   { href: '/#announcements', label: 'Announcements' },
   { href: '/#services', label: 'Services' },
   { href: '/#documents', label: 'Documents' },
