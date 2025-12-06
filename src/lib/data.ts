@@ -1,4 +1,4 @@
-import { Megaphone, FileText, Wrench, Trash2, Lightbulb, FilePenLine, Info } from "lucide-react";
+import { Megaphone, FileText, Wrench, Trash2, Lightbulb, FilePenLine, Info, HandHelping } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 export type Announcement = {
@@ -11,6 +11,13 @@ export type Announcement = {
 
 
 export const announcements: Announcement[] = [
+  {
+    icon: HandHelping,
+    title: "Bantuan Sosial Tunai (BST) Tahap 3",
+    date: "26 Juli 2024",
+    shortContent: "Pencairan Bantuan Sosial Tunai (BST) tahap 3 akan dimulai pada tanggal 1 Agustus 2024 di kantor kelurahan.",
+    content: "Pemerintah akan kembali menyalurkan Bantuan Sosial Tunai (BST) untuk tahap ketiga.\n\nJadwal Pencairan:\nTanggal: 1 - 3 Agustus 2024\nWaktu: 08:00 - 15:00 WIB\nLokasi: Kantor Kelurahan Sukaraya\n\nSyarat Pengambilan:\n- Membawa KTP asli dan fotokopi.\n- Membawa Kartu Keluarga (KK) asli dan fotokopi.\n- Mengikuti protokol kesehatan.\n\nDiharapkan warga penerima bantuan untuk datang sesuai jadwal yang telah ditentukan untuk menghindari kerumunan.",
+  },
   {
     icon: Info,
     title: "Pembaruan Aplikasi Sukaraya Connect",
